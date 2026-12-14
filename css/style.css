@@ -2104,18 +2104,30 @@ scroll{
 }
 
 .assign-col:nth-child(1) .flip-back {
-    background-image: url("../assets/img/assigment/case-1.png");
+    background-image: url("../assets/img/projects/Synex\ logo.png");
 }
 
 .assign-col:nth-child(2) .flip-back {
-    background-image: url("../assets/img/assigment/case-2.gif");
+    background-image: url("../assets/img/projects/Synex\ logo.png");
 }
 
 .assign-col:nth-child(3) .flip-back {
-    background-image: url("../assets/img/assigment/case-3.gif");
+    background-image: url("../assets/img/projects/daylight-light.webp");
 }
 
 .assign-col:nth-child(4) .flip-back {
+    background-image: url("../assets/img/assigment/case-1.png");
+}
+
+.assign-col:nth-child(5) .flip-back {
+    background-image: url("../assets/img/assigment/case-2.gif");
+}
+
+.assign-col:nth-child(6) .flip-back {
+    background-image: url("../assets/img/assigment/case-3.gif");
+}
+
+.assign-col:nth-child(7) .flip-back {
     background-image: url("../assets/img/assigment/case-4.gif");
 }
 
